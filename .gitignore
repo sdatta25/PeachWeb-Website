@@ -4,3 +4,6 @@ node_modules/
 .DS_Store
 dist/
 .vite/
+
+# Inquiries the backend stores at runtime (visitor names, emails, messages): never commit
+backend/data/

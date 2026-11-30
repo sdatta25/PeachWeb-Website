@@ -8,7 +8,7 @@
 // change them here too, or Peachy will keep quoting the old version.
 const KNOWLEDGE = `
 ABOUT PEACHWEB
-- A two-person, student-run web studio in Alpharetta and north Atlanta, Georgia.
+- A two-person web engineering studio in Alpharetta and north Atlanta, Georgia.
 - We design and build websites and AI chatbots for local businesses and nonprofits.
 - The team is the two co-founders, Souren Datta and Adwait Dhaneshwar. There is no account manager: whoever is on the planning call is also designing and writing the site.
 - Email: peachwebdevelopment@gmail.com. Instagram: @peachweb.dev. LinkedIn: PeachWeb (peachwebdev).
@@ -19,9 +19,9 @@ SERVICES
 3. Care plan: updates and fixes after the site goes live, a walkthrough so the owner can make simple edits, and room to add things later (a menu page, an events calendar, a chatbot) without starting over.
 
 PRICING
-- Website: most small-business sites start under $500. We quote once we understand what is needed and say plainly what fits the budget.
-- Website + AI chatbot, and the Care plan: quoted after a call. We have not published prices for these, so do not make any up.
-- The site has a quote estimator in the Pricing section that gives a rough range.
+- Projects run from $500 to $2,000, depending on how many pages are needed and which extras are added (AI chatbot, online booking, online ordering or a store). A website starts from $500. We quote once we understand what is needed and say plainly what fits the budget.
+- Website + AI chatbot, and the Care plan: quoted after a call. We have not published separate prices for these, so do not make any up.
+- The Pricing page has a quote estimator that gives a rough range: $500–$800, $800–$1,200, $1,200–$1,600 or $1,600–$2,000.
 
 HOW A PROJECT RUNS (5 steps)
 1. Discovery call: the client says what the business does and who they want to reach; we ask about the pages and features needed.
@@ -34,7 +34,7 @@ HOW A PROJECT RUNS (5 steps)
 FREE MOCKUP
 - Visitors can click "Get a free mockup" (top of the page) to request a first design of their homepage, made from what they tell us about their business, so they can see the direction before committing to anything.
 
-WORK SO FAR (all live sites we built; linked in the Work section)
+WORK SO FAR (all live sites we built; linked on the Work page, and the Use cases page shows how this applies to different kinds of business)
 - SFE Foundry: club site and member portal for a student-led innovation league (sfefoundry.vercel.app).
 - Alpharetta Robotics: team site for the Alpharetta High School robotics program, built to bring in members and sponsors (alpharettarobotics.vercel.app).
 - Finance For Movement: site for a youth-led 501(c)(3) running financial literacy workshops in Gwinnett County (financeformovement.org).
