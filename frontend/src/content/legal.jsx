@@ -4,23 +4,13 @@
 // practice here that the site does not have, and update this file when the site changes (for
 // example if analytics, a new form provider or another third-party service is added).
 //
-// TODO(PLACEHOLDER): every <Placeholder> below is a value the owners must confirm before this goes
-// live. Search this file for "TODO" to find them all. Once they are confirmed, set
-// SHOW_PLACEHOLDERS to false: that removes the visible [PLACEHOLDER: ...] markers from the pages.
+// The retention periods, response time and portfolio-permission statement below were confirmed
+// by the owners on November 30, 2026.
 import { EMAIL } from './site'
 
-// TODO: change this date whenever either document changes.
-export const LAST_UPDATED = 'November 5, 2026'
-
-// TODO(PLACEHOLDER): set to false after the retention periods and the response time are confirmed.
-export const SHOW_PLACEHOLDERS = true
-
-function Placeholder({ children }) {
-  if (!SHOW_PLACEHOLDERS) return <>{children}</>
-  return (
-    <mark className="rounded bg-peach px-1.5 py-0.5 font-semibold text-dark">[PLACEHOLDER: {children}]</mark>
-  )
-}
+// Change this date (and the <lastmod> for /privacy and /terms in public/sitemap.xml) whenever
+// either document changes.
+export const LAST_UPDATED = 'November 30, 2026'
 
 const Mail = () => <a href={`mailto:${EMAIL}`} className="link text-dark [overflow-wrap:anywhere]">{EMAIL}</a>
 const Privacy = () => <a href="/privacy" className="link text-dark">Privacy Policy</a>
@@ -41,7 +31,7 @@ export const privacy = {
       body: (
         <>
           <p>
-            PeachWeb is a student-run web design studio in Alpharetta, Georgia. We design and build websites and
+            PeachWeb is a two-person web design and engineering studio in Alpharetta, Georgia. We design and build websites and
             AI chatbots for local businesses and nonprofits.
           </p>
           <p>Questions about this policy or your information? Email us at <Mail />.</p>
@@ -135,13 +125,11 @@ export const privacy = {
       title: 'How long we keep it',
       body: (
         <>
-          {/* TODO(PLACEHOLDER): confirm both retention periods with the owners. Nothing in the code deletes
-              data automatically today, so whoever handles the inbox needs to follow whatever is chosen here. */}
-          {/* TODO(PLACEHOLDER): this does not cover an inquiry that was answered but did not become a project.
-              Decide how long that is kept and add it. */}
+          {/* Nothing in the code deletes data automatically. Whoever handles the inbox has to delete
+              inquiries and client records by hand on this schedule. */}
           <ul>
-            <li>Inquiries that go unanswered: <Placeholder>30 days</Placeholder>.</li>
-            <li>Clients: for the length of the project plus <Placeholder>2 years</Placeholder>.</li>
+            <li>Inquiries that do not become a project, whether or not we replied: 6 months from our last contact.</li>
+            <li>Clients: for the length of the project plus 2 years.</li>
           </ul>
           <p>After that, we delete the information.</p>
         </>
@@ -175,8 +163,7 @@ export const privacy = {
             You can ask us to show you the information we hold about you, correct it, or delete it. Email <Mail />{' '}
             from the address you used to contact us so we can find it.
           </p>
-          {/* TODO(PLACEHOLDER): confirm the response time for access, correction and deletion requests. */}
-          <p>We will respond within <Placeholder>30</Placeholder> days.</p>
+          <p>We will respond within 10 days.</p>
         </>
       ),
     },
@@ -282,8 +269,8 @@ export const terms = {
       body: (
         <>
           <p>The content, design, and code of this website belong to PeachWeb.</p>
-          {/* TODO(PLACEHOLDER): confirm that every portfolio screenshot and client name on the site is shown with
-              the client's permission. This sentence states it as fact. */}
+          {/* Confirmed by the owners: every client on the Work page agreed. Get permission before adding a
+              new project, or reword this sentence. */}
           <p>
             Portfolio screenshots and client names appear with permission. Work we build for a client belongs to
             that client, as set out in their agreement.

@@ -182,8 +182,9 @@ entries in `vite.config.js`, like `404.html`) and `vercel.json` (`cleanUrls`, wh
 
 - The copy was written from an audit of what the site and backend actually do. If you add analytics, a new
   form provider, an embed, or change where data goes, update `legal.jsx` in the same change.
-- Retention periods and the response time are **placeholders**: search `legal.jsx` for `TODO(PLACEHOLDER)`.
-  They show on the page as highlighted `[PLACEHOLDER: ...]` until you set `SHOW_PLACEHOLDERS` to `false`.
+- Retention periods (inquiries 6 months, clients project + 2 years), the 10-day response time and the
+  portfolio-permission statement were confirmed on November 30, 2026. Nothing deletes data automatically, so
+  the inbox needs clearing by hand on that schedule.
 - Change `LAST_UPDATED` in `legal.jsx` whenever either document changes, and the `lastmod` in
   `public/sitemap.xml`.
 - Both forms show "By submitting, you agree to our Privacy Policy" under their submit button, and the
