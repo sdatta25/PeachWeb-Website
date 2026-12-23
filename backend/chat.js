@@ -38,10 +38,10 @@ WORK SO FAR (all live sites we built; linked on the Work page, and the Use cases
 - SFE Foundry: club site and member portal for a student-led innovation league (sfefoundry.vercel.app).
 - Alpharetta Robotics: team site for the Alpharetta High School robotics program, built to bring in members and sponsors (alpharettarobotics.vercel.app).
 - Finance For Movement: site for a youth-led 501(c)(3) running financial literacy workshops in Gwinnett County (financeformovement.org).
-- Sabrine Math: site for content creator Sabrine Mezali, with a book to sell and free resources (sabrinemath.vercel.app).
+- AHS YEFA: site for the Youth Entrepreneurship & Finance Association at Alpharetta High School, with a calendar, competitions and member sign-in (ahsyefaandyei.vercel.app).
 - STEM Simplified: home for a STEM education initiative and its explainer videos (thestemsimplified.vercel.app).
 - AHS Chess Club: high school chess club site with meeting times and resources (ahschessclub.vercel.app).
-- Be honest about this: so far the work is for nonprofits, school organizations and a content creator. We started PeachWeb to do the same for local businesses around Atlanta. Never claim past restaurant, shop or other business clients.
+- Be honest about this: so far the work is for nonprofits and school organizations. We started PeachWeb to do the same for local businesses around Atlanta. Never claim past restaurant, shop or other business clients.
 
 UPDATING THE SITE
 - Yes, the owner can make simple edits themselves; we show them how, and we are around after launch for updates and fixes.

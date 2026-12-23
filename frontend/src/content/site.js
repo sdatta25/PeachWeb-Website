@@ -72,7 +72,6 @@ export const useCases = [
       'Links out to your channels, and one link back to you',
     ],
     flow: ['A follower clicks your link', 'They land on your own site', 'They buy, download, or subscribe'],
-    example: 'sabrine-math',
   },
   {
     id: 'membership',
@@ -163,11 +162,11 @@ export const projects = [
     builder: 'Souren',
   },
   {
-    slug: 'sabrine-math',
-    name: 'Sabrine Math',
-    url: 'https://sabrinemath.vercel.app',
-    type: 'Content creator',
-    line: 'Site for content creator Sabrine Mezali, with a book to sell and free resources to share.',
+    slug: 'ahs-yefa',
+    name: 'AHS YEFA',
+    url: 'https://ahsyefaandyei.vercel.app',
+    type: 'School club',
+    line: 'Site for the Youth Entrepreneurship & Finance Association at Alpharetta High School, with a calendar, competitions, and member sign-in.',
     builder: 'Souren',
   },
   {
@@ -251,8 +250,8 @@ export const founders = [
     role: 'Co-founder',
     photo: '/founders/souren.jpg',
     linkedin: 'https://www.linkedin.com/in/sourendatta/',
-    bio: 'I’m Souren Datta, co-founder of PeachWeb. I became interested in website design after I started making websites for nonprofits and school clubs, and I loved shipping them so the people behind each one could put the site to work and benefit from it. I’ve built sites for Finance For Movement, SFE Foundry, AHS YEFA, and content creator Sabrine Mezali. When you work with PeachWeb, you work directly with me and Adwait. We answer our own emails, and we won’t hand your project to someone else.',
-    work: ['PeachWeb', 'Finance For Movement', 'SFE Foundry', 'AHS YEFA', 'Sabrine Mezali (content creator)'],
+    bio: 'I’m Souren Datta, co-founder of PeachWeb. I became interested in website design after I started making websites for nonprofits and school clubs, and I loved shipping them so the people behind each one could put the site to work and benefit from it. I’ve built sites for Finance For Movement, SFE Foundry, and AHS YEFA. When you work with PeachWeb, you work directly with me and Adwait. We answer our own emails, and we won’t hand your project to someone else.',
+    work: ['PeachWeb', 'Finance For Movement', 'SFE Foundry', 'AHS YEFA'],
   },
   {
     name: 'Adwait Dhaneshwar',
@@ -334,6 +333,6 @@ export const faqs = [
   },
   {
     q: 'Have you built sites for businesses like mine?',
-    a: "Every site we have shipped is live and linked on the Work page: a membership site with a member portal, a team site built to bring in sponsors, a site that sells a book, and more. The engineering is the same for a local business. See the Use cases page for how it applies to yours.",
+    a: "Every site we have shipped is live and linked on the Work page: a membership site with a member portal, a team site built to bring in sponsors, an economics club site with a calendar and competition list, and more. The engineering is the same for a local business. See the Use cases page for how it applies to yours.",
   },
 ]
